@@ -1,0 +1,227 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body{
+  background: #0b1120;
+  color: white;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 60px;
+}
+
+.logo{
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav{
+  display: flex;
+  gap: 20px;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+}
+
+main{
+  padding: 40px 60px;
+}
+
+.home{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 50px;
+
+  margin-bottom: 50px;
+}
+
+.text{
+  width: 60%;
+}
+
+.mini-text{
+  margin-bottom: 10px;
+}
+
+.text h1{
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.job{
+  margin-bottom: 20px;
+}
+
+.desc{
+  line-height: 25px;
+}
+
+.foto{
+  width: 250px;
+  border-radius: 15px;
+}
+
+.button{
+  margin-top: 20px;
+
+  display: flex;
+  gap: 10px;
+}
+
+.button button{
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.container{
+  margin-top: 40px;
+  padding: 30px;
+
+  background: #111827;
+  border-radius: 15px;
+}
+
+.judul{
+  margin-bottom: 20px;
+}
+
+.about{
+  display: flex;
+  gap: 40px;
+}
+
+.about-left,
+.about-right{
+  width: 50%;
+}
+
+.skill{
+  display: flex;
+  gap: 15px;
+
+  margin-top: 20px;
+}
+
+.skill img{
+  width: 40px;
+}
+
+.contact{
+  display: flex;
+  gap: 40px;
+}
+
+.form,
+.info{
+  width: 50%;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea{
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+}
+
+textarea{
+  height: 120px;
+}
+
+.submit{
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sosmed{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+  color: white;
+}
+
+.card img{
+  width: 30px;
+}
+
+table{
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+table,
+th,
+td{
+  border: 1px solid white;
+}
+
+th,
+td{
+  padding: 12px;
+  text-align: center;
+}
+
+footer{
+  text-align: center;
+  padding: 20px;
+}
+
+@media(max-width: 900px){
+
+  header{
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .home,
+  .about,
+  .contact{
+    flex-direction: column;
+  }
+
+  .text,
+  .about-left,
+  .about-right,
+  .form,
+  .info{
+    width: 100%;
+  }
+
+  .home{
+    text-align: center;
+  }
+
+  .button{
+    justify-content: center;
+  }
+}

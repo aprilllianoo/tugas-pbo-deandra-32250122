@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Profile Tugas PBO Deandra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="profile-dean.css">
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">Apriliano.</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+      <div class="text">
+
+        <p class="mini-text">Hai, Saya</p>
+
+        <h1>DEANDRA APRILIANO PUTRA</h1>
+
+        <p class="job">
+          Seorang <br>
+          <span>Mahasiswa IT & UI/UX Designer</span>
+        </p>
+
+        <p class="desc">
+          Prodi: Informatika <br>
+          NIM : 32550122
+        </p>
+
+        <div class="button">
+
+          <button onclick="sapa()">
+            Sapa Saya
+          </button>
+
+          <button onclick="gantiBackground()">
+            Ganti Background
+          </button>
+
+          <button onclick="tampilkanWaktu()">
+            Tampilkan Waktu
+          </button>
+
+        </div>
+
+        <p id="hasil"></p>
+
+      </div>
+
+      <img
+        src="foto.jpg"
+        class="foto"
+      >
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="container" id="about">
+
+      <div class="about">
+
+        <div class="about-left">
+
+          <h2 class="judul">TENTANG SAYA</h2>
+
+          <p>
+            Perkenalkan saya Deandra Apriliano dan biasa dipanggil Dean.
+            Hobi saya adalah belajar coding, mendesain UI/UX,
+            dan bermain game.
+          </p>
+
+          <br>
+
+          <p>
+            Saya memiliki kemampuan dasar dalam HTML, CSS,
+            PHP serta desain UI/UX.
+          </p>
+
+          <br>
+
+          <p>
+            Saat ini saya bercita-cita menjadi seorang
+            UI/UX Designer atau Front End Developer.
+          </p>
+
+          <div class="skill">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968267.png">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/919/919830.png">
+
+          </div>
+
+        </div>
+
+        <div class="about-right">
+
+          <h2 class="judul">Biodata Diri</h2>
+
+          <div class="info">
+
+            <p>
+              <b>Nama Lengkap:</b><br>
+              Deandra Apriliano Putra
+            </p>
+
+            <p>
+              <b>Tempat/Tanggal Lahir:</b><br>
+              Bandung, 01 April 2007
+            </p>
+
+            <p>
+              <b>Riwayat Pendidikan:</b><br>
+              Universitas Bunda Mulia (2025-Sekarang)
+            </p>
+
+            <p>
+              SMK Letris Indonesia 2 (2022-2025)
+            </p>
+
+            <p>
+              SMP Anugrah Abadi (2019-2022)
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="container" id="contact">
+
+      <div class="contact">
+
+        <div class="form">
+
+          <h2 class="judul">Form Kontak</h2>
+
+          <form>
+
+            <input type="text" placeholder="Masukan Nama">
+
+            <input type="email" placeholder="Masukan Email">
+
+            <input type="text" placeholder="Pilih Kelamin">
+
+            <textarea placeholder="Tulis pesan"></textarea>
+
+            <button
+              type="button"
+              class="submit"
+              onclick="kirimPesan()">
+
+              Kirim Pesan
+
+            </button>
+
+          </form>
+
+        </div>
+
+        <div class="info">
+
+          <h2 class="judul">Let's Connect</h2>
+
+          <div class="sosmed">
+
+            <a href="https://mail.google.com/mail/u/0/" class="card">
+
+              <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png">
+
+              <span>
+                s32250122@gmail.com
+              </span>
+
+            </a>
+
+            <a href="https://wa.me/628123456789" class="card">
+
+              <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+
+              <span>
+                08123456789
+              </span>
+
+            </a>
+
+            <a href="https://www.instagram.com/yanncg/" class="card">
+
+              <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+
+              <span>
+                @yanncg
+              </span>
+
+            </a>
+
+          </div>
+
+          <p class="thank">
+            Thank You.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TABLE -->
+    <section class="container">
+
+      <h2 class="judul">
+        Daftar Mata Kuliah
+      </h2>
+
+      <table>
+
+        <tr>
+          <th>No</th>
+          <th>Mata Kuliah</th>
+          <th>SKS</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Pemrograman Berorientasi Objek</td>
+          <td>4</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Struktur Data dan Algoritma</td>
+          <td>4</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Aljabar Linear</td>
+          <td>2</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>Logika Matematika</td>
+          <td>2</td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td>Agama</td>
+          <td>2</td>
+        </tr>
+
+        <tr>
+          <td>6</td>
+          <td>Bahasa Indonesia</td>
+          <td>2</td>
+        </tr>
+
+        <tr>
+          <td>7</td>
+          <td>Etiket dan Komunikasi Skill</td>
+          <td>4</td>
+        </tr>
+
+      </table>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Apriliano Portfolio</p>
+  </footer>
+
+  <script src="profile-dean.js"></script>
+
+</body>
+</html>
